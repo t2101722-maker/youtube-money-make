@@ -1,0 +1,26 @@
+# Generated and private files
+.env
+.env.*
+!.env.example
+*client_secret*.json
+client_secrets.json
+token.json
+credentials.json
+*.pem
+*.key
+
+# Local production files
+work/
+renders/
+exports/
+media/
+models/
+.cache/
+__pycache__/
+node_modules/
+.venv/
+venv/
+build/
+dist/
+.DS_Store
+Thumbs.db
