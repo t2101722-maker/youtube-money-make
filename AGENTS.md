@@ -12,3 +12,11 @@ You are helping produce original YouTube videos in this repository.
 - Prefer narrow OAuth scopes. This project does not provide unrestricted YouTube Studio access.
 - Do not overwrite user footage, scripts, or project files without preserving their contents.
 - Keep user media and episode materials under ignored `work/` so they do not enter the public GitHub repository.
+
+## NeonRush channel context and niche research
+
+- For channel strategy, topic selection, competitor research, trend analysis or a content calendar for NeonRush, read `docs/NEONRUSH_NICHE_RESEARCH.md` before proposing ideas.
+- Treat that document's subscriber/view figures as historical owner-provided snapshots, not live analytics. Verify current data before making current-performance claims.
+- Keep NeonRush focused on English-language geography storytelling and map-based explanations unless the owner explicitly changes the positioning.
+- Research competitor outliers relative to each channel's own comparable-video median. Separate Shorts and long-form, use recent samples, cite URLs and dates, and do not rank ideas by raw views alone.
+- Never claim a niche is trending from one example or promise virality. Label weak evidence and distinguish hypotheses from measured results.
