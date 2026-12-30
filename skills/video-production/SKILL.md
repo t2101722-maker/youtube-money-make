@@ -20,6 +20,18 @@ Create a reviewable, original YouTube video package: brief, research notes, scri
 - Do not promise viral performance or monetization.
 - Respect source licenses, model/voice terms, music rights, privacy, and platform policies.
 
+## NeonRush reference selection gate
+
+For every new NeonRush geography video, read `docs/NEONRUSH_NICHE_RESEARCH.md` and `docs/NEONRUSH_WINNER_LED_VISUAL_PRODUCTION.md` before topic selection or production.
+
+- Base the reference board on NeonRush's verified winners and recent competitor outliers, not on arbitrary episode numbers.
+- Shorts 007 is not a default template. Do not reuse any prior episode as a template unless its performance data or the specific feature being studied supports that choice.
+- Use vidIQ Competitors and Outliers when available. If access is unavailable, state so and use public sources without pretending to have vidIQ data.
+- Inspect actual successful videos and sampled frames before describing animation, shot structure, pacing, map style, labels, transitions or sound. If video playback is unavailable, label the visual audit incomplete.
+- Study GeoGlobeTales and several other geography channels as references, but create original NeonRush scripts, maps, graphic assets, shot sequences and sound design.
+- A storyboard must specify the purpose of each map shot, geographic scale, camera movement, labels, transitions and the information revealed.
+- Do not render until the research brief, reference board, original script, fact-check and asset-rights notes are complete.
+
 ## Shorts retention review
 
 Before production, review the concept and script specifically for viewer retention. Do not promise or predict a view count.
