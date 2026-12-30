@@ -44,3 +44,13 @@ goes wrong.
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+## NeonRush planning
+
+Before planning uploads for NeonRush, read `docs/NEONRUSH_NICHE_RESEARCH.md`. Build the calendar from evidence-backed geography story clusters, not generic trending lists.
+
+- Keep the channel promise centered on English-language geography explained through maps.
+- Use the initial 7/3/2 test mix from the strategy document for a 12-upload experiment: core geography, adjacent geography-history/comparisons, and clearly labelled what-if experiments. Adjust only after reviewing channel results.
+- Keep Shorts and long-form scorecards separate. Use Shorts to test one-question concepts; expand into long-form only when the subject has enough depth and the audience response supports it.
+- Every planned upload needs a viewer promise, title concept, opening hook, evidence/source plan, visual reveal, and one post-publication hypothesis.
+- Do not schedule a trend unless its freshness, channel fit and factual basis are checked on the planning date.
