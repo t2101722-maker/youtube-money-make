@@ -7,17 +7,18 @@
 ## Быстрый старт
 
 1. Прочитай [docs/SETUP.md](docs/SETUP.md) и [docs/LOCAL-INVENTORY.md](docs/LOCAL-INVENTORY.md).
-2. Для Claude Code project skills уже находятся в `.claude/skills/`; остальные coding-агенты могут прочитать [AGENTS.md](AGENTS.md).
-3. Выбери нужные программы в [docs/TOOLS.md](docs/TOOLS.md). Они не устанавливаются вместе с клоном.
-4. Создай выпуск по [templates/episode-brief.md](templates/episode-brief.md).
-5. Храни исходники и рендеры в `work/` — эта папка исключена из Git.
-6. Для загрузки настрой OAuth отдельно по [docs/YOUTUBE.md](docs/YOUTUBE.md).
+2. Для стратегии NeonRush и анализа ниши прочитай [docs/NEONRUSH_NICHE_RESEARCH.md](docs/NEONRUSH_NICHE_RESEARCH.md).
+3. Для Claude Code project skills уже находятся в `.claude/skills/`; остальные coding-агенты могут прочитать [AGENTS.md](AGENTS.md).
+4. Выбери нужные программы в [docs/TOOLS.md](docs/TOOLS.md). Они не устанавливаются вместе с клоном.
+5. Создай выпуск по [templates/episode-brief.md](templates/episode-brief.md).
+6. Храни исходники и рендеры в `work/` — эта папка исключена из Git.
+7. Для загрузки настрой OAuth отдельно по [docs/YOUTUBE.md](docs/YOUTUBE.md).
 
 ## Папки
 
 - `.claude/skills/` — 11 YouTube skills и 9 HyperFrames skills, собранных из локальных upstream-репозиториев с сохранением лицензий.
 - `skills/video-production/` — универсальная инструкция для других coding-агентов.
-- `docs/` — настройка, подбор программ, рабочий процесс, OAuth и локальный инвентарь.
+- `docs/` — настройка, подбор программ, рабочий процесс, OAuth, локальный инвентарь и стратегия ниши NeonRush.
 - `templates/` — бриф и чеклист упаковки выпуска.
 
 ## Лицензии и секреты

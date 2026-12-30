@@ -19,3 +19,41 @@ Create a reviewable, original YouTube video package: brief, research notes, scri
 - Keep all episode materials under ignored `work/` so private media never enters the public GitHub repository.
 - Do not promise viral performance or monetization.
 - Respect source licenses, model/voice terms, music rights, privacy, and platform policies.
+
+## Shorts retention review
+
+Before production, review the concept and script specifically for viewer retention. Do not promise or predict a view count.
+
+### Pre-production checks
+- **Immediate hook:** In the first 1–2 seconds, show the central question, surprising result, or conflict. Avoid opening with a map, logo, general background, or slow setup unless it is itself the hook.
+- **Title-to-opening match:** The first spoken line and first visual must begin delivering the promise made by the title.
+- **Curiosity gap:** Give viewers a clear reason to continue. State the question, then reveal useful information in stages without withholding the basic premise for too long.
+- **Information density:** Every beat must add a fact, consequence, contrast, or new question. Remove repeated explanations and filler.
+- **Visual progression:** Change the visual when the idea changes. Avoid reusing the same map, object, flag, or framing unless the repetition adds meaning.
+- **Concrete details:** Prefer specific, verified numbers, comparisons, examples, and cause-and-effect explanations over vague claims.
+- **Ending and loop:** Resolve the opening question. Use a callback or a natural transition to the opening only when it improves comprehension. Do not add an unrelated CTA that interrupts the payoff.
+
+### Beat-by-beat retention pass
+Create a timeline for the full Short. For every beat, record:
+1. Timestamp range.
+2. Voiceover line.
+3. New information or question introduced.
+4. Visual and on-screen text.
+5. Why a viewer would continue to the next beat.
+
+Flag any beat that repeats information, delays the title promise, introduces unexplained context, or lacks a clear visual purpose. Rewrite or remove it.
+
+### Final retention QA
+Before rendering, score each item as Pass or Revise:
+- The opening is understandable without prior context.
+- The title promise appears in the opening.
+- The first meaningful reveal arrives quickly.
+- Each beat adds new information.
+- Visuals change with the ideas and do not feel repetitive.
+- Numbers and factual claims have reliable sources.
+- The ending delivers the promised payoff.
+- The full runtime matches the intended format.
+
+After publishing, compare Shorts using the same observation window where possible. Review **Stayed to watch**, **Average percentage viewed**, **Average view duration**, and **Engaged views** together. Compare videos of similar length and topic where possible. Treat early view counts as noisy evidence, not a verdict. Change one major production variable per test so the result remains interpretable.
+
+Do not assume a tool, model, voice, or editing workflow caused a performance change without a controlled comparison. Retention metrics help identify where a video loses viewers; they do not prove the cause by themselves.
