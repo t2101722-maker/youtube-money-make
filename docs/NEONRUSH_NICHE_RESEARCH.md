@@ -166,3 +166,14 @@ Return a concise research report with:
 7. Uncertainties and missing data.
 
 Never promise a specific number of views, subscribers, revenue or algorithmic reach. Research informs decisions; only the channel's own results can validate fit.
+
+## Mandatory visual-reference workflow
+
+Before producing any new geography video, also read [NEONRUSH_WINNER_LED_VISUAL_PRODUCTION.md](NEONRUSH_WINNER_LED_VISUAL_PRODUCTION.md). That document defines:
+- vidIQ Competitors and Outliers workflow when access is available.
+- Selection of successful videos using channel-relative performance.
+- Frame-by-frame visual audits of GeoGlobeTales and other relevant creators.
+- The rule that Shorts 007 and other numbered episodes are not default references.
+- Original NeonRush map design, animation, shot planning and production gates.
+
+Do not start a script or render from a random reference. First identify successful references and document why they qualify.
