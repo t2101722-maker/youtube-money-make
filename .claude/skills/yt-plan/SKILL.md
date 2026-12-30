@@ -40,15 +40,20 @@ A table: day, format, working title, the one sentence it promises, and what alre
 Then the honest line at the bottom - how many hours this costs, and what to drop first if the week
 goes wrong.
 
-## The gate
+## The Gate
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
 
 ## NeonRush planning
 
-Before planning uploads for NeonRush, read `docs/NEONRUSH_NICHE_RESEARCH.md`. Build the calendar from evidence-backed geography story clusters, not generic trending lists.
+Before planning uploads for NeonRush, read `docs/NEONRUSH_NICHE_RESEARCH.md` and `docs/NEONRUSH_WINNER_LED_VISUAL_PRODUCTION.md`.
 
+- Build the calendar from evidence-backed geography story clusters, not generic trending lists.
+- Use vidIQ Competitors and Outliers when available to identify current successful topics and high-velocity videos. If unavailable, state this and use public sources.
+- Prioritize NeonRush's own verified winners and recent competitor outliers, measured against each channel's comparable-video median.
+- Never select Shorts 007 or another numbered episode as the default model. Select prior episodes only when performance metrics support them.
+- Include a visual reference board for each planned anchor video: at least five relevant GeoGlobeTales Shorts and three examples from other geography channels, with links and timestamped visual observations when playback is accessible.
 - Keep the channel promise centered on English-language geography explained through maps.
 - Use the initial 7/3/2 test mix from the strategy document for a 12-upload experiment: core geography, adjacent geography-history/comparisons, and clearly labelled what-if experiments. Adjust only after reviewing channel results.
 - Keep Shorts and long-form scorecards separate. Use Shorts to test one-question concepts; expand into long-form only when the subject has enough depth and the audience response supports it.
