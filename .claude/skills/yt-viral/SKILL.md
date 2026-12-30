@@ -43,3 +43,16 @@ their voice, with what they have.
 
 Nothing here publishes. This skill writes and you publish. Every output ends in a block the user
 copies, and the last line of every run is the question: **ship it, or change it?**
+
+## NeonRush niche research
+
+When this skill is used for NeonRush, read `docs/NEONRUSH_NICHE_RESEARCH.md` first. Do not treat "viral" as a list of the largest raw view counts.
+
+- Focus on English-language geography and map-storytelling channels that serve a similar audience.
+- Separate Shorts and long-form. Compare similar durations and recent publication windows.
+- Collect at least 4 comparable uploads per channel; aim for 10 recent uploads and 8–15 relevant channels where data is available.
+- Calculate each video's views divided by that channel's median views for comparable uploads. Keep raw views, dates, duration and sample size visible.
+- Cluster outliers by the viewer question or story mechanism. Prefer patterns repeated by multiple independent channels.
+- Cross-check recent examples with public search demand, comments and NeonRush's own analytics. Cite URLs and collection dates.
+- Score ideas using channel fit, hook, repeatable demand, map explainability, originality, source quality and production feasibility, as defined in the NeonRush strategy document.
+- Return evidence, caveats and original angles. Never copy scripts or distinctive packaging, and never promise views.
